@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tarot Journal</title>
+    <style>
+        body { background-color: #1a1a2e; color: white; text-align: center; font-family: sans-serif; }
+        .box { margin-top: 50px; padding: 20px; }
+        img { width: 250px; border-radius: 15px; box-shadow: 0 0 20px rgba(255,255,255,0.2); }
+        button { 
+            padding: 15px 30px; font-size: 20px; cursor: pointer; 
+            background: #e94560; color: white; border: none; border-radius: 10px;
+            margin-top: 20px;
+        }
+        button:hover { background: #ff2e63; }
+        .meaning { font-size: 18px; font-style: italic; color: #f1f1f1; margin-top: 20px;}
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>🔮 Daily Tarot Card</h1>
+        
+        {% if card %}
+            <h2>{{ card.name }}</h2>
+            <img src="{{ card.image }}" alt="Card Image">
+            <p class="meaning">"{{ card.meaning }}"</p>
+        {% else %}
+            <p>What does the universe want to tell you today?</p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/54/RWS_Tarot_Back.jpg" style="opacity: 0.5;">
+        {% endif %}
+
+        <br><br>
+        <form action="/" method="post">
+            <button type="submit">Draw a Card</button>
+        </form>
+    </div>
+</body>
+</html>
