@@ -67,4 +67,4 @@ This project was designed and developed by:
 
 İrem Akay - 230204059
 
-Diclenaz Ermen - 230204020
+Diclenaz Erman - 230204020
